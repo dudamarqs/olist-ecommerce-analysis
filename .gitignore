@@ -1,0 +1,12 @@
+olist.duckdb
+.venv/
+__pycache__/
+*.pyc
+
+# originais em portugues, mantidos no disco mas fora do repo publico
+carregar.py
+simulacao_ruido.py
+simulacao_amplitude.py
+ESQUEMA.md
+PERGUNTAS.md
+queries/analise.sql
